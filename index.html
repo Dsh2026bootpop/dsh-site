@@ -171,6 +171,15 @@
     </div>
   </section>
 
+  <section id="iosnote" style="display:none">
+    <h2>IOS</h2>
+    <p class="lead">iPhone / iPad 无法安装 APK，可先体验网页版</p>
+    <div class="card" style="text-align:center">
+      <p style="margin-bottom:16px">网页体验版包含：逐字打字、全息进度环、系统语音朗读，效果与 App 接近。</p>
+      <a class="btn btn-main" href="boot.html">▶ 打开网页体验版</a>
+    </div>
+  </section>
+
   <footer>
     <b>1+ 开屏</b> · 科幻开屏壁纸演示项目<br />
     本地构建 · 数据仅存于本机 · 与任何手机厂商无关
@@ -178,6 +187,15 @@
 </div>
 
 <div id="toast">官网已更新到新版本</div>
+<script>
+  if(/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)){
+    var a=document.getElementById('dl');
+    if(a){ a.textContent='▶ 体验网页版'; a.setAttribute('href','boot.html'); }
+    var n=document.getElementById('iosnote'); if(n) n.style.display='block';
+    var note=document.querySelector('.note');
+    if(note) note.textContent='iOS 无法直接安装 APK，可点上方按钮体验网页版；Android 用户请下载安装包。';
+  }
+</script>
 <script>
 (function(){
   var cur = null;
