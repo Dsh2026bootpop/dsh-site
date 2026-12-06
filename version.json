@@ -1,14 +1,14 @@
 {
  "name": "1+ 开屏",
- "versionName": "5.0",
- "versionCode": 36,
- "size": 468296,
- "sizeText": "457 KB",
- "date": "2026-12-04",
+ "versionName": "5.1",
+ "versionCode": 37,
+ "size": 4216199,
+ "sizeText": "4117 KB",
+ "date": "2026-12-06",
  "file": "assets/1plus-boot-popup.apk",
  "notes": [
-  "正式版 5.0",
-  "界面标注改为「正式版」",
-  "包含：解锁自检动画、机型自选 970 款、密钥体系、三页导航、反馈与管理员端、内置更新检查"
+  "新增苹果 iPhone：57 款机型（iPhone 初代到 iPhone 19 Pro Max）",
+  "iPhone 系列配 A 系列芯片与对应 iOS 版本，品牌引擎为 Metal 引擎",
+  "机型总数 1027 款"
  ]
 }
