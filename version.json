@@ -1,13 +1,13 @@
 {
  "name": "1+ 开屏",
- "versionName": "6.0",
- "versionCode": 39,
- "size": 4216199,
- "sizeText": "4117 KB",
+ "versionName": "6.1",
+ "versionCode": 40,
+ "size": 4220295,
+ "sizeText": "4121 KB",
  "date": "2026-12-09",
  "file": "assets/1plus-boot-popup.apk",
  "notes": [
-  "自检界面改为 NEXUS // CORE 风格：光核 + 六边形 + 环形刻度 + 四角 HUD + 底部进度",
-  "保留逐字台词、语音与失败锁屏逻辑"
+  "回退自检界面：恢复 NEXUS 之前的 HYPER ENGINE 全息面板版本",
+  "保留逐字台词、语音、失败锁屏"
  ]
 }
