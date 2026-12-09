@@ -1,12 +1,13 @@
 {
  "name": "1+ 开屏",
- "versionName": "5.2",
- "versionCode": 38,
+ "versionName": "6.0",
+ "versionCode": 39,
  "size": 4216199,
  "sizeText": "4117 KB",
  "date": "2026-12-09",
  "file": "assets/1plus-boot-popup.apk",
  "notes": [
-  "修复：切换机型后再解锁，自检台词仍显示旧机型（现在每次播放都重新读取机型）"
+  "自检界面改为 NEXUS // CORE 风格：光核 + 六边形 + 环形刻度 + 四角 HUD + 底部进度",
+  "保留逐字台词、语音与失败锁屏逻辑"
  ]
 }
